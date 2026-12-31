@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>RUMAH DATA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2317406b'/%3E%3Cg fill='%23e3ecf6'%3E%3Crect x='6' y='6' width='28' height='8' rx='2'/%3E%3Crect x='6' y='16' width='28' height='8' rx='2'/%3E%3Crect x='6' y='26' width='28' height='8' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+// Alamat aplikasi. Ganti baris ini bila deployment-nya berganti.
+var APP = 'https://script.google.com/macros/s/AKfycbztTa8eBRtvbbqLJmRoqowc8ImmjW1uvqV_ZwnjPb1jfp2A5p1VE8o4tPXCBafX4OF1NQ/exec';
+var m = /[?&]share=([a-f0-9]{64})(?:&|$)/.exec(location.search);
+var TUJUAN = APP + (m ? '?share=' + m[1] : '') + (/^#\/[\w\/-]*$/.test(location.hash) ? location.hash : '');
+location.replace(TUJUAN);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbztTa8eBRtvbbqLJmRoqowc8ImmjW1uvqV_ZwnjPb1jfp2A5p1VE8o4tPXCBafX4OF1NQ/exec"></noscript>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;padding:24px;color:#fff;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(700px 420px at 50% 42%,#174a7a 0,transparent 70%),#06182b}
+.l{width:76px;padding:8px;border-radius:12px;background:linear-gradient(#3a70a8,#17406b);display:grid;gap:6px;box-shadow:0 14px 34px rgba(4,18,36,.35)}
+.l i{position:relative;height:17px;border-radius:4px;background:linear-gradient(#f2f7fc,#cddbe9);animation:d 1.8s cubic-bezier(.5,0,.3,1) infinite}
+.l i:nth-child(2){animation-delay:.2s}.l i:nth-child(3){animation-delay:.4s}
+.l i::after{content:"";position:absolute;left:50%;top:7px;width:18px;height:3px;margin-left:-9px;border-radius:3px;background:#5b7da3}
+@keyframes d{0%,55%,100%{transform:none}25%{transform:translateY(3px) scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.l i{animation:none}}
+b{font-size:18px;letter-spacing:.2em}p{margin:4px 0 0;color:#c3d5e8}
+a{color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:12px;padding:10px 18px;text-decoration:none;font-weight:600}
+a:hover{background:rgba(255,255,255,.12)}a:focus-visible{outline:2px solid #7cb4ff;outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="l" aria-hidden="true"><i></i><i></i><i></i></div>
+<div role="status"><b>RUMAH DATA</b><p>Membuka RUMAH DATA…</p></div>
+<a id="buka" href="https://script.google.com/macros/s/AKfycbztTa8eBRtvbbqLJmRoqowc8ImmjW1uvqV_ZwnjPb1jfp2A5p1VE8o4tPXCBafX4OF1NQ/exec">Buka sekarang</a>
+<script>document.getElementById('buka').href = TUJUAN;</script>
+</body>
+</html>
